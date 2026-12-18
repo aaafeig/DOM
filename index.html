@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM манипуляции - 7 заданий</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>DOM манипуляции - 7 заданий</h1>
+    </header>
+
+    <main>
+        <section class="task" id="task1">
+            <h2>Задание 1. Скрытие и показ текста</h2>
+            <div class="task-content">
+                <h3 class="task-title">Заголовок для скрытия/показа</h3>
+                <button class="hide-show-btn">Скрыть</button>
+            </div>
+        </section>
+
+        <section class="task" id="task2">
+            <h2>Задание 2. Изменение стиля элемента</h2>
+            <div class="task-content">
+                <p class="color-text">Этот текст изменит цвет при нажатии на кнопку</p>
+                <button class="color-change-btn">Изменить цвет</button>
+            </div>
+        </section>
+
+        <section class="task" id="task3">
+            <h2>Задание 3. Динамическое изменение текста</h2>
+            <div class="task-content">
+                <h3 class="dynamic-text">Оригинальный текст заголовка</h3>
+                <button class="text-change-btn">Изменить текст</button>
+            </div>
+        </section>
+
+        <section class="task" id="task4">
+            <h2>Задание 4. Поиск и изменение элементов по классу</h2>
+            <div class="task-content">
+                <p class="description">Первый элемент с классом description</p>
+                <p class="description">Второй элемент с классом description</p>
+                <p class="description">Третий элемент с классом description</p>
+                <button class="change-all-btn">Изменить все элементы</button>
+            </div>
+        </section>
+
+        <section class="task" id="task5">
+            <h2>Задание 5. Работа с querySelectorAll</h2>
+            <div class="task-content">
+                <p>Этот абзац не имеет класса description</p>
+                <p class="description">Этот абзац имеет класс description</p>
+                <p>Этот абзац также не имеет класса description</p>
+                <p class="description">Этот абзац тоже имеет класс description</p>
+                <button class="change-description-btn">Изменить элементы с классом description</button>
+            </div>
+        </section>
+
+        <section class="task" id="task6">
+            <h2>Задание 6. Добавление нового элемента в DOM</h2>
+            <div class="task-content">
+                <div class="elements-container">
+                    <p>Существующий элемент</p>
+                </div>
+                <button class="add-element-btn">Добавить элемент</button>
+            </div>
+        </section>
+
+        <section class="task" id="task7">
+            <h2>Задание 7. Удаление элемента</h2>
+            <div class="task-content">
+                <div class="removable-elements">
+                    <p class="description">Первый элемент с классом description (будет удален)</p>
+                    <p class="description">Второй элемент с классом description</p>
+                    <p>Этот элемент без класса description</p>
+                    <p class="description">Третий элемент с классом description</p>
+                </div>
+                <button class="remove-element-btn">Удалить первый элемент с классом description</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Все 7 заданий по манипуляции DOM элементами</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
